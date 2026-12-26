@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Gusto Document Storage](https://gusto.com)**  
-
-  HRIS-integrated employee document vault automating offer letter templates, onboarding e-signatures, tax form storage (W-2/W-4/I-9), and employee self-service access.
-
-
-
-- **[Box (Box Enterprise & Box Shield)](https://box.com)**  
-
-  Intelligent Content Management cloud platform offering granular HR folder permissions, automated retention schedules, Box Sign e-signatures, and HIPAA/GDPR/SOC 2 governance.
-
-
-
-- **[Dropbox Business](https://dropbox.com)**  
-
-  Cloud file synchronization, sharing, and storage platform featuring team folders, Dropbox Sign (HelloSign) integration, remote device wipe, and audit logs.
-
-
-
-- **[Google Drive (Google Workspace Enterprise)](https://google.com)**  
-
-  Cloud content collaboration and storage suite offering Shared Drives, Data Loss Prevention (DLP) rules, Google Vault eDiscovery retention, and fine-grained sharing controls.
-
-
-
-- **[PandaDoc](https://pandadoc.com)**  
-
-  Document automation and e-signature platform streamlining HR offer letters, onboarding packets, policy acknowledgments, and centralized contract repositories.
-
-
-
-- **[DocuSign (DocuSign IAM & Navigator)](https://docusign.com)**  
-
-  Enterprise agreement management and e-signature cloud uniting digital signing workflows, AI-assisted contract repositories, and automated HRIS archiving.
-
-
-
-- **[DynaFile](https://dynafile.com)**  
-
-  Paperless HR document management software specializing in scanning legacy paper personnel files, barcode indexing, missing-document audits, and HRIS integrations.
-
-
-
-- **[PeopleDoc (UKG HR Service Delivery)](https://ukg.com)**  
-
-  Enterprise HR document management platform automating digital employee file organization, country-specific statutory retention rules, e-signatures, and audit readiness.
-
-
-
-- **[Egnyte](https://egnyte.com)**  
-
-  Unified content security and governance platform providing hybrid cloud file storage, automated PII/sensitive-data classification, ransomware protection, and retention policies.
-
-
-
-- **[Laserfiche](https://laserfiche.com)**  
-
-  Enterprise Content Management (ECM) and workflow automation platform widely deployed by HR teams for digital employee records, e-forms, and records-retention compliance.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Drive (Google Workspace Enterprise)](https://google.com)** | Cloud content collaboration and storage suite offering Shared Drives, Data Loss Prevention (DLP) rules, Google Vault eDiscovery retention, and fine-grained sharing controls. | **$7.00/user/month** (Business Starter, annual) or $8.40/user/month (monthly); 30 GB pooled storage/user | **14-day free trial** with full Workspace access (no credit card required upfront) | **~$471B TTM revenue / ~$3.5T market cap** (Alphabet) |
+| **[PeopleDoc (UKG HR Service Delivery)](https://ukg.com)** | Enterprise HR document management platform automating digital employee file organization, country-specific statutory retention rules, e-signatures, and audit readiness. | **Quote-based enterprise PEPM** (varies by headcount, modules, and one-time implementation fee) | **No free tier or self-service trial**; requires guided sales demo | **~$4.7B annual revenue / ~$22B merger valuation** (UKG) |
+| **[DocuSign (DocuSign IAM & Navigator)](https://docusign.com)** | Enterprise agreement management and e-signature cloud uniting digital signing workflows, AI-assisted contract repositories, and automated HRIS archiving. | **$10/month** (Personal, annual, 1 user, 5 envelopes/mo); Business Standard starts at **$25/user/month** (annual, 100 envelopes/user/yr) | **Free account** to sign/store received docs (0 regular sends); **14–30 day free trial** of Business Pro with limited envelope pool (no credit card required) | **~$3.22B FY26 revenue / ~$13B–$15B market cap** |
+| **[Dropbox Business](https://dropbox.com)** | Cloud file synchronization, sharing, and storage platform featuring team folders, Dropbox Sign (HelloSign) integration, remote device wipe, and audit logs. | **$15/user/month** (Standard, annual) or $18/user/month (monthly); 3 TB pooled storage | **30-day free trial** for Standard/Advanced team plans (credit card required upfront; auto-converts if not cancelled) | **~$2.53B TTM revenue / ~$7.7B market cap** |
+| **[Box (Box Enterprise & Box Shield)](https://box.com)** | Intelligent Content Management cloud platform offering granular HR folder permissions, automated retention schedules, Box Sign e-signatures, and HIPAA/GDPR/SOC 2 governance. | **$5–$7/user/month** (Business Starter, 3-user minimum); Business plans from $15/user/month (annual) | **Free individual plan** (1 user, 10 GB storage, 250 MB max file size); time-limited free trials for Business plans | **~$1.18B FY26 revenue / ~$6.5B market cap** |
+| **[Gusto Document Storage](https://gusto.com)** | HRIS-integrated employee document vault automating offer letter templates, onboarding e-signatures, tax form storage (W-2/W-4/I-9), and employee self-service access. | **$49/month base + $6/person/month** (Simple plan); Contractor-only from $35/mo + $6/contractor | **No free-forever tier or standard upfront free trial** for core payroll; occasional promotional base-price discounts | **>$1B TTM revenue / ~$9.3B private valuation** |
+| **[Egnyte](https://egnyte.com)** | Unified content security and governance platform providing hybrid cloud file storage, automated PII/sensitive-data classification, ransomware protection, and retention policies. | **$22/user/month** (Business, annual); Enterprise Lite from $39/user/month | **15-day free trial** capped at up to 10 employee users and ~20 GB trial storage (no credit card required) | **~$250M–$262M est. annual revenue / ~$1.5B private valuation** |
+| **[PandaDoc](https://pandadoc.com)** | Document automation and e-signature platform streamlining HR offer letters, onboarding packets, policy acknowledgments, and centralized contract repositories. | **$19/user/month** (Starter, annual) or $35/user/month (monthly); Business from $49/user/month (annual) | **Free-forever plan ($0)**: 5 documents/month, max 2 recipients/doc, 5 reusable templates, unlimited users & e-signatures | **~$100M est. ARR / ~$1B private valuation** |
+| **[Laserfiche](https://laserfiche.com)** | Enterprise Content Management (ECM) and workflow automation platform widely deployed by HR teams for digital employee records, e-forms, and records-retention compliance. | **$42/user/month** (Business+, annual, 500-user min) or **$73/user/month** (Professional, annual, 5-user min) | **No self-service free trial**; guided demo or partner-led evaluation (historically up to 45 days) via sales/VAR | **~$75M+ est. annual revenue** (private, bootstrapped) |
+| **[DynaFile](https://dynafile.com)** | Paperless HR document management software specializing in scanning legacy paper personnel files, barcode indexing, missing-document audits, and HRIS integrations. | **~$799/month baseline** (directory-listed starting rate) via custom quote-based annual subscription | **No self-service free trial**; requires scheduling a live sales demo | **~$5M–$10M est. annual revenue** (private) |
 
 
 
